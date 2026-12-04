@@ -26,8 +26,8 @@
 
 | Puerta | Qué es | Lenguaje | Última vez |
 |---|---|---|---|
-| [`asotra`](https://github.com/martin15006/asotra) | — | JavaScript | ayer |
-| [`entrevistas`](https://github.com/martin15006/entrevistas) | — | JavaScript | hace 1 sem |
+| [`entrevistas`](https://github.com/martin15006/entrevistas) | — | JavaScript | hoy |
+| [`asotra`](https://github.com/martin15006/asotra) | — | JavaScript | hace 2 días |
 | [`flota-sena`](https://github.com/martin15006/flota-sena) | Control de flota vehicular: de aquí nació SISVIA. | JavaScript | hace 2 sem |
 | [`skills-del-sistema-public`](https://github.com/martin15006/skills-del-sistema-public) | — | PowerShell | hace 3 sem |
 | [`higman`](https://github.com/martin15006/higman) | — | Python | hace 1 meses |
