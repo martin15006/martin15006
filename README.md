@@ -26,12 +26,12 @@
 
 | Puerta | Qué es | Lenguaje | Última vez |
 |---|---|---|---|
-| [`entrevistas`](https://github.com/martin15006/entrevistas) | — | JavaScript | hace 3 días |
-| [`asotra`](https://github.com/martin15006/asotra) | — | JavaScript | hace 1 sem |
+| [`entrevistas`](https://github.com/martin15006/entrevistas) | — | JavaScript | hace 4 días |
+| [`asotra`](https://github.com/martin15006/asotra) | — | JavaScript | hace 2 sem |
 | [`flota-sena`](https://github.com/martin15006/flota-sena) | Control de flota vehicular: de aquí nació SISVIA. | JavaScript | hace 1 meses |
 | [`skills-del-sistema-public`](https://github.com/martin15006/skills-del-sistema-public) | — | PowerShell | hace 1 meses |
 | [`higman`](https://github.com/martin15006/higman) | — | Python | hace 2 meses |
-| [`cv-app`](https://github.com/martin15006/cv-app) | Mi hoja de personaje: CV en línea. | JavaScript | hace 3 meses |
+| [`cv-app`](https://github.com/martin15006/cv-app) | Mi hoja de personaje: CV en línea. | JavaScript | hace 4 meses |
 | [`ollama`](https://github.com/martin15006/ollama) | Cliente de escritorio para chatear con mis modelos locales. | Python | hace 4 meses |
 | [`artificial`](https://github.com/martin15006/artificial) | Actividades del curso de IA del SENA, en Colab. | Jupyter Notebook | hace 4 meses |
 | [`martin15006.github.io`](https://github.com/martin15006/martin15006.github.io) | Mi página en GitHub Pages. | HTML | hace 5 meses |
@@ -40,7 +40,7 @@
 | [`landding-pages-Grimoire`](https://github.com/martin15006/landding-pages-Grimoire) | Landing pages del Grimorio. | JavaScript | hace 8 meses |
 | [`desarrollo_git`](https://github.com/martin15006/desarrollo_git) | Practicando git. | JavaScript | hace 9 meses |
 | [`callback-hell`](https://github.com/martin15006/callback-hell) | Ejercicio: salir del infierno de callbacks. | — | hace 9 meses |
-| [`callback`](https://github.com/martin15006/callback) | Ejercicio: callbacks en JavaScript. | JavaScript | hace 9 meses |
+| [`callback`](https://github.com/martin15006/callback) | Ejercicio: callbacks en JavaScript. | JavaScript | hace 10 meses |
 | [`git_1`](https://github.com/martin15006/git_1) | Mi primer repo: probando cómo funciona git. | JavaScript | hace 10 meses |
 
 </details>
