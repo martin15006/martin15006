@@ -6,7 +6,7 @@
 
 </div>
 
-<img src="assets/ficha.svg" alt="Ficha del jugador: Martín, nivel 19, rango B" width="100%">
+<img src="assets/ficha.svg" alt="Ficha del jugador: Martín, nivel 20, rango B" width="100%">
 
 <img src="assets/mision.svg" alt="Misiones del Sistema: diaria, semanal y principal" width="100%">
 
@@ -26,10 +26,10 @@
 
 | Puerta | Qué es | Lenguaje | Última vez |
 |---|---|---|---|
-| [`entrevistas`](https://github.com/martin15006/entrevistas) | — | JavaScript | hace 3 días |
+| [`skills-del-sistema-public`](https://github.com/martin15006/skills-del-sistema-public) | — | PowerShell | hoy |
+| [`entrevistas`](https://github.com/martin15006/entrevistas) | — | JavaScript | hace 4 días |
 | [`asotra`](https://github.com/martin15006/asotra) | — | JavaScript | hace 3 sem |
 | [`flota-sena`](https://github.com/martin15006/flota-sena) | Control de flota vehicular: de aquí nació SISVIA. | JavaScript | hace 1 meses |
-| [`skills-del-sistema-public`](https://github.com/martin15006/skills-del-sistema-public) | — | PowerShell | hace 1 meses |
 | [`higman`](https://github.com/martin15006/higman) | — | Python | hace 2 meses |
 | [`cv-app`](https://github.com/martin15006/cv-app) | Mi hoja de personaje: CV en línea. | JavaScript | hace 4 meses |
 | [`ollama`](https://github.com/martin15006/ollama) | Cliente de escritorio para chatear con mis modelos locales. | Python | hace 4 meses |
